@@ -1,3 +1,4 @@
+//> using dep org.scala-lang.modules::scala-parallel-collections:1.3.0
 import common._
 import scala.collection.parallel.CollectionConverters._
 import Oraculo._

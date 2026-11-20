@@ -63,3 +63,5 @@ build/
 
 /src/test/*
 !/src/test/scala/
+
+.scala-build
