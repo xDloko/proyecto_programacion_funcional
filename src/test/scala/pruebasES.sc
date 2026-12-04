@@ -1,3 +1,4 @@
+import ArbolSufijos.arbolDeSufijos
 
 import Oraculo._
 import ReconstCadenas._
@@ -118,6 +119,9 @@ reconstruirCadenaMejorado(s2_8.length, crearOraculo(costoOraculo)(s2_8))
 reconstruirCadenaTurbo(s1_8.length, crearOraculo(costoOraculo)(s1_8))
 reconstruirCadenaTurbo(s2_8.length, crearOraculo(costoOraculo)(s2_8))
 println(reconstruirCadenaTurboMejorada(s1_8.length, crearOraculo(costoOraculo)(s1_8)))
-reconstruirCadenaTurboMejorada(s2_8.length, crearOraculo(costoOraculo)(s2_8))
-reconstruirCadenaTurboAcelerada(s1_8.length, crearOraculo(costoOraculo)(s1_8))
-reconstruirCadenaTurboAcelerada(s2_8.length, crearOraculo(costoOraculo)(s2_8))
+println(reconstruirCadenaTurboMejorada(s2_8.length, crearOraculo(costoOraculo)(s2_8)))
+println(reconstruirCadenaTurboAcelerada(s1_8.length, crearOraculo(costoOraculo)(s1_8)))
+println(reconstruirCadenaTurboAcelerada(s2_8.length, crearOraculo(costoOraculo)(s2_8)))
+
+// val ss = Seq(Seq('A','C','A','C'),Seq('C','A','C','T'))
+// println(arbolDeSufijos(ss))
